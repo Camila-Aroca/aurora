@@ -1,0 +1,23 @@
+import { db } from "@/data/persistence/dexie/DexieDatabase";
+import { createRepository } from "@/data/repositories/createRepository";
+
+export const areaRepository = createRepository(db.areas);
+export const goalRepository = createRepository(db.goals);
+export const monthlyObjectiveRepository = createRepository(db.monthlyObjectives);
+export const weeklyOutcomeRepository = createRepository(db.weeklyOutcomes);
+export const projectRepository = createRepository(db.projects);
+export const taskRepository = createRepository(db.tasks);
+export const calendarBlockRepository = createRepository(db.calendarBlocks);
+export const reminderRepository = createRepository(db.reminders);
+export const habitRepository = createRepository(db.habits);
+export const habitEntryRepository = createRepository(db.habitEntries);
+export const studyPlanRepository = createRepository(db.studyPlans);
+export const studyModuleRepository = createRepository(db.studyModules);
+export const studySessionRepository = createRepository(db.studySessions);
+export const braindumpRepository = createRepository(db.braindumpItems);
+export const reviewRepository = createRepository(db.reviews);
+export const pomodoroRepository = createRepository(db.pomodoroSessions);
+export const savedInspirationRepository = createRepository(db.savedInspirations);
+export const externalEventRepository = createRepository(db.externalEvents);
+export const resourceRepository = createRepository(db.resources);
+export const settingsTable = db.settings;
